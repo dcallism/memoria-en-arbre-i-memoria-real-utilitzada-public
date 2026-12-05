@@ -5,8 +5,7 @@
 
 ![Memòria en arbre: documentació en arbre + context viu sota demanda](memoria-en-arbre-README.gif)
 
-- [**Versió en tokens: documentació**](https://github.com/dcallism/memoria-en-arbre-i-memoria-real-utilitzada-public).
-- [**Versió en caràcters: documentació i kit local**](https://github.com/dcallism/chatgpt-memoria-en-arbre-i-memoria-real-utilitzada-public).
+- [Clicar aquí per aplicar la versió en caràcters (aplicable a ChatGPT i altres IA que NO fan públics els tokens que ocupen els documents)](https://github.com/dcallism/chatgpt-memoria-en-arbre-i-memoria-real-utilitzada-public)
 
 La reconnexió d'un xat requereix indicar-li l'índex, disposar d'accés als documents i autoritzar-ne la consulta. La il·lustració no acredita càrrega automàtica ni recuperació de tot l'historial.
 
