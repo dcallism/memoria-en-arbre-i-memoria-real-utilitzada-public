@@ -3,6 +3,15 @@
 **Concepció, disseny del mètode i direcció del projecte:** Daniel Callís Morales.
 **Codi i documentació elaborats amb assistència d’IA:** Codex i Claude-Code.
 
+![Memòria en arbre: documentació en arbre + context viu sota demanda](memoria-en-arbre-README.gif)
+
+- [**Versió en tokens: documentació**](https://github.com/dcallism/memoria-en-arbre-i-memoria-real-utilitzada-public).
+- [**Versió en caràcters: documentació i kit local**](https://github.com/dcallism/chatgpt-memoria-en-arbre-i-memoria-real-utilitzada-public).
+
+La reconnexió d'un xat requereix indicar-li l'índex, disposar d'accés als documents i autoritzar-ne la consulta. La il·lustració no acredita càrrega automàtica ni recuperació de tot l'historial.
+
+El GIF es comparteix sota [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), amb reconeixement de Daniel Callís Morales i indicació de l'assistència d'IA.
+
 Especificació del sistema d'ús i gestió de la memòria d'un agent. Qualsevol agent amb accés a aquest repositori (p. ex. Codex) pot implementar-lo replicant l'estructura i les regles que es descriuen aquí.
 
 > Versió documental de referència: llindars de 350.000 i 300.000 tokens.
